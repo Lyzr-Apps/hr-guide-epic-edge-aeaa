@@ -1,0 +1,21 @@
+{
+  "agent_name": "Document Collection Agent",
+  "agent_id": "699dbe668f70598787367963",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "current_document": "string",
+    "document_explanation": "string",
+    "documents_status": [
+      {
+        "name": "string",
+        "status": "string",
+        "notes": "string"
+      }
+    ],
+    "next_steps": "string",
+    "completion_percentage": "number",
+    "message": "string"
+  }
+}

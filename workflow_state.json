@@ -1,0 +1,25 @@
+{
+  "agents": {
+    "onboarding_coordinator": {
+      "agent_id": "699dbeb76a096c5237b8b13b",
+      "type": "manager"
+    },
+    "document_collection": {
+      "agent_id": "699dbe668f70598787367963",
+      "type": "sub-agent"
+    },
+    "policy_advisor": {
+      "agent_id": "699dbe7491aff1b6cbdfec0d",
+      "type": "sub-agent",
+      "rag_id": "699dbe55e9e49857cb7a3452"
+    },
+    "meeting_scheduler": {
+      "agent_id": "699dbea491aff1b6cbdfec13",
+      "type": "sub-agent"
+    },
+    "progress_tracker": {
+      "agent_id": "699dbe92312228fd8d64d878",
+      "type": "independent"
+    }
+  }
+}

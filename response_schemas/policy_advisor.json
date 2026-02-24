@@ -1,0 +1,15 @@
+{
+  "agent_name": "Policy Advisor Agent",
+  "agent_id": "699dbe7491aff1b6cbdfec0d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "answer": "string",
+    "policy_topic": "string",
+    "key_points": ["string"],
+    "related_topics": ["string"],
+    "source_reference": "string",
+    "message": "string"
+  }
+}

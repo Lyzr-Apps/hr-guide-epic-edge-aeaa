@@ -1,0 +1,38 @@
+{
+  "agent_name": "Onboarding Coordinator",
+  "agent_id": "699dbeb76a096c5237b8b13b",
+  "description": "Orchestrates the end-to-end onboarding journey by routing the new employee through document collection, policy guidance, and meeting scheduling phases in sequence. Aggregates completion status from each sub-agent.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "current_phase": "string",
+    "phase_status": "string",
+    "phases_overview": [
+      {
+        "phase_name": "string",
+        "status": "string",
+        "completion_percentage": "number",
+        "summary": "string"
+      }
+    ],
+    "next_action": "string",
+    "welcome_message": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "current_phase": "sample string",
+    "phase_status": "sample string",
+    "phases_overview": [
+      {
+        "phase_name": "sample string",
+        "status": "sample string",
+        "completion_percentage": 0,
+        "summary": "sample string"
+      }
+    ],
+    "next_action": "sample string",
+    "welcome_message": "sample string",
+    "message": "sample string"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agent_name": "Onboarding Coordinator",
+  "agent_id": "699dbeb76a096c5237b8b13b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "current_phase": "string",
+    "phase_status": "string",
+    "phases_overview": [
+      {
+        "phase_name": "string",
+        "status": "string",
+        "completion_percentage": "number",
+        "summary": "string"
+      }
+    ],
+    "next_action": "string",
+    "welcome_message": "string",
+    "message": "string"
+  }
+}

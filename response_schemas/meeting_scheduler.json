@@ -1,0 +1,23 @@
+{
+  "agent_name": "Meeting Scheduler Agent",
+  "agent_id": "699dbea491aff1b6cbdfec13",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "scheduled_meetings": [
+      {
+        "team_member": "string",
+        "role": "string",
+        "date": "string",
+        "time": "string",
+        "duration": "string",
+        "status": "string",
+        "meeting_link": "string"
+      }
+    ],
+    "available_slots": ["string"],
+    "next_steps": "string",
+    "message": "string"
+  }
+}

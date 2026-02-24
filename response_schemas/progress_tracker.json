@@ -1,0 +1,29 @@
+{
+  "agent_name": "Progress Tracker Agent",
+  "agent_id": "699dbe92312228fd8d64d878",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "employee_name": "string",
+    "department": "string",
+    "start_date": "string",
+    "overall_completion": "number",
+    "phases": [
+      {
+        "phase_name": "string",
+        "completion_percentage": "number",
+        "items": [
+          {
+            "item_name": "string",
+            "status": "string",
+            "notes": "string"
+          }
+        ]
+      }
+    ],
+    "alerts": ["string"],
+    "recommendations": ["string"],
+    "message": "string"
+  }
+}
